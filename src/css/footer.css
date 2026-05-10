@@ -1,0 +1,210 @@
+/* =========================
+   FOOTER ESTILO MODERNO
+========================= */
+
+footer {
+    background: #07101f;
+    color: white;
+
+    padding: 80px 8% 30px;
+}
+
+
+/* CONTENEDOR */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1.3fr;
+    gap: 50px;
+}
+
+
+/* LOGO */
+
+.footer-logo {
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 1.1;
+
+    color: #d4a017;
+
+    margin-bottom: 40px;
+}
+
+
+/* TITULOS */
+
+.footer-box h3,
+.footer-social-title {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+
+/* LINKS */
+
+.footer-box a {
+    display: block;
+
+    color: #d2d2d2;
+    text-decoration: none;
+
+    margin-bottom: 18px;
+
+    transition: .3s;
+}
+
+.footer-box a:hover {
+    color: #d4a017;
+    transform: translateX(5px);
+}
+
+
+/* INFO */
+
+.footer-box p {
+    color: #d2d2d2;
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+
+/* REDES */
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+}
+
+.social-icons a {
+    width: 50px;
+    height: 50px;
+
+    border: 2px solid #d4a017;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #d4a017;
+    font-size: 18px;
+
+    transition: .3s;
+}
+
+.social-icons a:hover {
+    background: #d4a017;
+    color: #07101f;
+    transform: translateY(-5px);
+}
+
+
+/* BOTON */
+
+.footer-reserva {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.btn-reserva {
+    display: inline-block;
+
+    background: #d4a017;
+    color: #07101f;
+
+    padding: 18px 45px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 17px;
+
+    transition: .3s;
+}
+
+.btn-reserva:hover {
+    background: #b8890f;
+    transform: scale(1.05);
+}
+
+
+/* LINEA */
+
+hr {
+    margin: 50px 0 20px;
+    border: 1px solid rgba(255, 255, 255, .08);
+}
+
+
+/* COPYRIGHT */
+
+.copy {
+    text-align: center;
+    color: #9a9a9a;
+    font-size: 14px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1100px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media(max-width:768px) {
+
+    footer {
+        padding: 70px 30px 30px;
+    }
+
+    .footer-container {
+        gap: 40px;
+    }
+
+    .footer-logo {
+        font-size: 42px;
+    }
+
+}
+
+
+@media(max-width:576px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .footer-box a:hover {
+        transform: none;
+    }
+
+    .btn-reserva {
+        width: 100%;
+    }
+
+    .footer-logo {
+        font-size: 36px;
+    }
+
+}
